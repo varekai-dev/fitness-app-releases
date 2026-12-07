@@ -1,0 +1,32 @@
+{
+  "name": "GetFit",
+  "identifier": "com.serhijsav.fitness.source",
+  "iconURL": "https://raw.githubusercontent.com/varekai-dev/fitness-app-releases/main/ios/icon.png",
+  "apps": [
+    {
+      "name": "GetFit",
+      "bundleIdentifier": "com.serhijsav.fitness",
+      "developerName": "GetFit",
+      "subtitle": "Тренування, їжа, вода і вага",
+      "localizedDescription": "Тренування, харчування, вода і вага з тренеркою Ярою.",
+      "iconURL": "https://raw.githubusercontent.com/varekai-dev/fitness-app-releases/main/ios/icon.png",
+      "tintColor": "#EAF46B",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "1.168.1",
+          "date": "2026-12-07T20:51:41Z",
+          "localizedDescription": "Show the whole exercise photo instead of cropping it",
+          "downloadURL": "https://github.com/varekai-dev/fitness-app-releases/releases/download/ios-v1.168.1/getfit.ipa",
+          "size": 49411371,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
