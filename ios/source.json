@@ -14,6 +14,14 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "1.168.2",
+          "date": "2026-12-07T22:08:26Z",
+          "localizedDescription": "Take each target's entitlements once when packaging the IPA [ipa]",
+          "downloadURL": "https://github.com/varekai-dev/fitness-app-releases/releases/download/ios-v1.168.2/getfit.ipa",
+          "size": 49718044,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.168.1",
           "date": "2026-12-07T20:51:41Z",
           "localizedDescription": "Show the whole exercise photo instead of cropping it",
@@ -23,8 +31,19 @@
         }
       ],
       "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
+        "entitlements": [
+          "com.apple.developer.healthkit",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Дозвольте доступ до фото, щоб додавати зображення вправ.",
+          "NSBluetoothAlwaysUsageDescription": "GetFit uses Bluetooth to connect to your treadmill and record your workout.",
+          "NSCameraUsageDescription": "Дозвольте доступ до камери, щоб фотографувати вправи.",
+          "NSMicrophoneUsageDescription": "Дозвольте доступ до мікрофона, щоб диктувати, що ви з’їли, і говорити з Ярою.",
+          "NSFaceIDUsageDescription": "Allow GetFit to access your Face ID biometric data.",
+          "NSHealthShareUsageDescription": "GetFit читає вагу, щоб показувати її в журналі ваги, і пульс з Apple Watch під час тренування.",
+          "NSHealthUpdateUsageDescription": "GetFit записує в Здоров’я воду, калорії з БЖВ і вагу, які ти вносиш у застосунку."
+        }
       }
     }
   ],
