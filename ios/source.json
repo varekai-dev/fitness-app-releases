@@ -14,6 +14,14 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "1.175.0",
+          "date": "2026-12-11T19:14:30Z",
+          "localizedDescription": "Merge pull request #52 from varekai-dev/staging",
+          "downloadURL": "https://github.com/varekai-dev/fitness-app-releases/releases/download/ios-v1.175.0/getfit.ipa",
+          "size": 50213463,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.174.0",
           "date": "2026-12-11T11:31:17Z",
           "localizedDescription": "Merge pull request #46 from varekai-dev/staging",
@@ -52,13 +60,13 @@
           "com.apple.security.application-groups"
         ],
         "privacy": {
-          "NSPhotoLibraryUsageDescription": "Дозвольте доступ до фото, щоб додавати зображення вправ.",
           "NSBluetoothAlwaysUsageDescription": "GetFit uses Bluetooth to connect to your treadmill and heart rate monitor and to read weight from your scale.",
           "NSCameraUsageDescription": "Дозвольте доступ до камери, щоб фотографувати вправи.",
+          "NSHealthUpdateUsageDescription": "GetFit записує в Здоров’я воду, калорії з БЖВ і вагу, які ти вносиш у застосунку.",
+          "NSHealthShareUsageDescription": "GetFit читає вагу, щоб показувати її в журналі ваги, і пульс з Apple Watch під час тренування.",
           "NSMicrophoneUsageDescription": "Дозвольте доступ до мікрофона, щоб диктувати, що ви з’їли, і говорити з Ярою.",
           "NSFaceIDUsageDescription": "Allow GetFit to access your Face ID biometric data.",
-          "NSHealthShareUsageDescription": "GetFit читає вагу, щоб показувати її в журналі ваги, і пульс з Apple Watch під час тренування.",
-          "NSHealthUpdateUsageDescription": "GetFit записує в Здоров’я воду, калорії з БЖВ і вагу, які ти вносиш у застосунку."
+          "NSPhotoLibraryUsageDescription": "Дозвольте доступ до фото, щоб додавати зображення вправ."
         }
       }
     }
