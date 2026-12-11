@@ -14,6 +14,14 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "1.174.0",
+          "date": "2026-12-11T11:31:17Z",
+          "localizedDescription": "Merge pull request #46 from varekai-dev/staging",
+          "downloadURL": "https://github.com/varekai-dev/fitness-app-releases/releases/download/ios-v1.174.0/getfit.ipa",
+          "size": 50163518,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.173.2",
           "date": "2026-12-10T23:13:05Z",
           "localizedDescription": "Merge pull request #43 from varekai-dev/staging",
